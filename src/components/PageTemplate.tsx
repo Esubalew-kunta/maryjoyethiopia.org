@@ -2,17 +2,10 @@ import type { Metadata } from "next";
 import Blocks from "@/components/Blocks";
 import { getPage } from "@/lib/site";
 
+// Title only: no description or social-share tags while the site is kept out
+// of search engines (see robots in app/layout.tsx).
 export function buildMetadata(slug: string): Metadata {
-  const p = getPage(slug);
-  return {
-    title: p.title,
-    description: p.metaDescription,
-    openGraph: {
-      title: p.title,
-      description: p.metaDescription,
-      images: p.ogImage ? [p.ogImage] : undefined,
-    },
-  };
+  return { title: getPage(slug).title };
 }
 
 export default function PageTemplate({ slug }: { slug: string }) {

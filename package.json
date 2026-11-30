@@ -8,6 +8,7 @@
     "start": "next start",
     "serve": "node scripts/serve.mjs",
     "verify": "node scripts/verify.mjs",
+    "package": "npm run build && npm run verify && node scripts/package.mjs",
     "content": "node scripts/build-content.mjs"
   },
   "dependencies": {

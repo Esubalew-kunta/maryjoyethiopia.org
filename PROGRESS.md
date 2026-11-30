@@ -10,7 +10,7 @@ A static rebuild of **https://maryjoyethiopia.org** — an Ethiopian NGO's WordP
 site whose codebase was lost. Rebuilt by reverse-engineering the live site's
 compiled CSS and DOM, because no source was available.
 
-Rebuilt as a **statically exported Next.js 16 app**: 20 pages, all 389 images
+Rebuilt as a **statically exported Next.js 16 app**: 20 pages, all 394 images
 and PDFs served locally. Zero runtime dependency on the original WordPress host.
 
 - **Local path:** `C:\Users\Esubalew\Desktop\mery joy\maryjoy-next`
@@ -27,7 +27,7 @@ and PDFs served locally. Zero runtime dependency on the original WordPress host.
 | Dependencies | ✅ 29 packages, **0 vulnerabilities** |
 | Lint | ⚠️ **Removed** — see §6. No `npm run lint` exists anymore |
 | Git | ✅ All work committed and pushed (`4aee74a`) |
-| Vercel deploy | 🔴 **BLOCKED on one dashboard setting** — see §3 |
+| Hostinger deploy | ✅ Live at https://maryjoyethlopia.org since 2026-12-01 (the Hostinger website's domain is spelled "ethlopia") — see §11. Vercel (§3) was the earlier plan |
 | Domain | ⬜ Not configured (no `maryjoyethiopia.org` DNS yet) |
 
 ### Verify the build still works
@@ -35,7 +35,7 @@ and PDFs served locally. Zero runtime dependency on the original WordPress host.
 ```powershell
 npm install
 npm run build
-npm run verify     # asserts 1 <h1> per page + 0 broken images
+npm run verify     # asserts 1 <h1> per page + 0 broken images + noindex
 ```
 
 `npm run verify` must print `RESULT: all pages OK`.
@@ -127,8 +127,9 @@ out/                         ← deployable static site
 npm run dev       # dev server
 npm run build     # static export → out/
 npm run serve     # serve out/ at http://localhost:4321
-npm run verify    # assert 1 <h1>/page + 0 broken images
+npm run verify    # assert 1 <h1>/page + 0 broken images + noindex
 npm run content   # regenerate src/data/content.json from content/
+npm run package   # build + verify + zip out/ → deploy/site.zip (for Hostinger, §11)
 ```
 
 ---
@@ -208,11 +209,28 @@ Do not "fix" them without checking the original first.
 
 Also preserved: two different SEO plugins ran simultaneously upstream
 (All in One SEO 4.9.3 *and* Yoast 26.7), producing malformed
-`twitter:site` / `sameAs` values. The rebuild emits clean metadata instead.
+`twitter:site` / `sameAs` values. The rebuild emits no SEO metadata at all (see
+"Search engines are blocked" in §8).
 
 ---
 
 ## 8. Other things the next session should know
+
+**Search engines are blocked, by the owner's request (2026-12-01).** Every page
+has `<meta name="robots" content="noindex, nofollow">` (`robots` in
+`src/app/layout.tsx`), and `public/.htaccess` sends `X-Robots-Tag: noindex,
+nofollow` on every file, PDFs and photos included. `npm run verify` fails if a page
+lacks it. Meta descriptions and Open Graph/Twitter tags are no longer emitted;
+the text is still in `content/*.json` (`metaDescription`, `ogImage`). There's no
+`robots.txt` on purpose: a `Disallow` would stop Google from ever seeing the
+noindex. To allow indexing later, undo all three (layout, `.htaccess`, verify) and
+restore `buildMetadata` in `src/components/PageTemplate.tsx`.
+
+**The old host bot-checks VPN traffic.** Through Proton VPN, maryjoyethiopia.org
+answers every request with a "One moment, please..." page instead of the file, so
+scraping fails. Turn the VPN off first. If `npm run content` ever lists an asset
+under "LINKED TO THE ORIGINAL SITE", save it under `public/uploads/<same path>`,
+add its URL to `scrape/manifest.json`, and rerun `npm run content`.
 
 **Forms are live Google Forms iframes** on `/sponsor-child/`,
 `/in-kind-donation/`, `/feeding/`, `/membership/`, `/volunteer/`. These match the
@@ -262,10 +280,41 @@ This is **Windows / PowerShell**, which broke two things:
 
 ## 10. Remaining work
 
-- [ ] **Deploy to Vercel** with Output Directory blank (§3) — the only blocker
-- [ ] Point `maryjoyethiopia.org` at the Vercel project (DNS + domain)
+- [x] **Deploy to Hostinger** (§11), live at https://maryjoyethlopia.org
+- [ ] Point `maryjoyethiopia.org` at the Hostinger website (DNS + domain)
 - [ ] Consider replacing the Facebook/Instagram embeds on the homepage with real
       live feeds — they were static cards, because the originals need OAuth
 - [ ] `/contact/` form has no backend — wire to Formspree, Resend, or similar
 - [ ] Ask whether homepage "recency" claims still hold (8000+ children, 1000+
       elders, 148,986 beneficiaries) — figures were copied as-is
+
+---
+
+## 11. Deploying to Hostinger
+
+The build is plain static files, so it deploys as a **static site**, not a
+Node.js app. Any Hostinger web hosting plan can serve it.
+
+```bash
+npm run package   # build + verify + zip out/ → deploy/site.zip (~145 MB, gitignored)
+```
+
+The zip holds the contents of `out/` at its root, `.htaccess` included.
+
+- **With the Hostinger plugin for Claude Code** (installed): sign in once via
+  `/mcp` → hostinger. Its static-site flow uploads `deploy/site.zip` and calls
+  `hosting_deployStaticSiteArchiveV1`.
+- **By hand:** hPanel → Websites → File Manager → `public_html`, upload
+  `site.zip`, then Extract. FTP also works.
+
+⚠️ A plugin deploy **wipes the website root** before extracting. If the old
+WordPress site is on that same Hostinger website, back it up first.
+
+`public/.htaccess` (the build copies it into `out/`) sets the 404 page and cache
+headers, turns off folder listings, and 301-redirects old `/wp-content/uploads/...`
+links to `/uploads/...`. Checked on Hostinger on 2026-12-01: `/about-us` redirects
+to `/about-us/`, a made-up URL gets the 404 page, `/uploads/2024/06/` returns 403,
+and the cache headers are applied.
+
+Turn on HTTPS in hPanel (Security → SSL), not in `.htaccess`, so the site
+still loads while the certificate is being issued.

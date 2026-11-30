@@ -1,0 +1,42 @@
+# Mary Joy Ethiopia: static Next.js export, served from the website root.
+# Next copies this file into out/. Hostinger runs LiteSpeed, which reads
+# Apache-style .htaccess.
+
+# No file listings for folders without a page, e.g. /uploads/2024/06/.
+Options -Indexes
+
+# Each page is <route>/index.html (trailingSlash: true), so /about-us/ is served
+# as a folder index. Paths with no page get the export's 404 page.
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Links to the old WordPress media (shared PDFs, image search results) point
+  # to the same file under /uploads/.
+  RewriteRule ^wp-content/uploads/(.*)$ /uploads/$1 [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Build files have a content hash (or build ID) in their path, so they never
+  # change. Cache them for a year.
+  <FilesMatch "\.(js|css|woff2?)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  # Photos, icons and PDFs: a month.
+  <FilesMatch "\.(jpe?g|png|gif|webp|svg|ico|pdf)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  # Pages and the .txt data files the router fetches: always revalidate, so a
+  # new deploy shows up right away.
+  <FilesMatch "\.(html|txt)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+
+  # Keep every page, photo and PDF out of search engines.
+  Header always set X-Robots-Tag "noindex, nofollow"
+
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>

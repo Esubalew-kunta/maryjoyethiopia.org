@@ -40,7 +40,7 @@ for (const p of pages) {
   const h1 = (html.match(/<h1[^>]*>/g) || []).length;
   const h2 = (html.match(/<h2[^>]*>/g) || []).length;
   const title = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || "";
-  const desc = /name="description"/.test(html);
+  const noindex = /<meta name="robots" content="noindex/.test(html);
 
   // resolve every local asset reference
   const refs = new Set();
@@ -59,7 +59,7 @@ for (const p of pages) {
   const remote = (html.match(/https:\/\/(?!www\.google|fonts\.g|docs\.google|www\.facebook|www\.instagram|maryjoyethiopia\.org)/g) || []).length;
 
   console.log(
-    `${p.padEnd(42)} h1=${h1} h2=${String(h2).padStart(2)} desc=${desc ? "y" : "N"} broken=${broken.length} | ${title.slice(0, 40)}`
+    `${p.padEnd(42)} h1=${h1} h2=${String(h2).padStart(2)} noindex=${noindex ? "y" : "N"} broken=${broken.length} | ${title.slice(0, 40)}`
   );
   if (broken.length) {
     broken.forEach((b) => console.log("     BROKEN: " + b));
@@ -69,7 +69,13 @@ for (const p of pages) {
     console.log("     !! no <h1>");
     problems++;
   }
+  if (!noindex) {
+    console.log("     !! not marked noindex");
+    problems++;
+  }
 }
 
 console.log("\ntotal local asset refs checked:", checkedAssets.size);
 console.log(problems === 0 ? "RESULT: all pages OK" : `RESULT: ${problems} problem(s)`);
+// Fail the command, so `npm run package` won't zip a broken build.
+if (problems) process.exitCode = 1;

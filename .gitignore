@@ -19,6 +19,8 @@
 
 # production
 /build
+# Hostinger upload archive (npm run package)
+/deploy/
 
 # misc
 .DS_Store
