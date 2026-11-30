@@ -8,8 +8,8 @@
       {
         "type": "hero",
         "slideshow": [
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/07/Ethiopian-Mother-photo.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/07/Ethiopian-Poor-Girl.jpg"
+          "/uploads/2024/07/Ethiopian-Mother-photo.jpg",
+          "/uploads/2024/07/Ethiopian-Poor-Girl.jpg"
         ],
         "heading": "MARY JOY ETHIOPIA",
         "subheading": "Is a non-governmental indigenous humanitarian organization established 30 years ago in 1994",
@@ -234,16 +234,16 @@
         "heading": "OUR PARTNERS",
         "carousel": true,
         "images": [
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/FDRE.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/05/logo_usaid.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/Ethio-Teclom.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/logo_fhi360_w.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/logo_BMSF_w.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/logo_WorldBank_w.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/logo_SOS_w.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/logo_OXFAM_w.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/12/logo_jica.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/12/logo_afriwork.jpg"
+          "/uploads/2024/06/FDRE.jpg",
+          "/uploads/2024/05/logo_usaid.png",
+          "/uploads/2024/06/Ethio-Teclom.jpg",
+          "/uploads/2024/06/logo_fhi360_w.png",
+          "/uploads/2024/06/logo_BMSF_w.png",
+          "/uploads/2024/06/logo_WorldBank_w.png",
+          "/uploads/2024/06/logo_SOS_w.png",
+          "/uploads/2024/06/logo_OXFAM_w.png",
+          "/uploads/2024/12/logo_jica.jpg",
+          "/uploads/2024/12/logo_afriwork.jpg"
         ]
       }
     ]
@@ -333,22 +333,22 @@
         "heading": "",
         "columns": 8,
         "images": [
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241120_163109-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241120_163339-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241120_163800-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241120_151900-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241120_151748-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241120_153927-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241120_153828-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241120_153815-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241120_160611-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/12/P_20241120_153959-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241115_091427-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241115_090847-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241115_090914-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241115_093822-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241115_154227-s-150x150.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/P_20241113_143429-s-150x150.jpg"
+          "/uploads/2025/01/P_20241120_163109-s-150x150.jpg",
+          "/uploads/2025/01/P_20241120_163339-s-150x150.jpg",
+          "/uploads/2025/01/P_20241120_163800-s-150x150.jpg",
+          "/uploads/2025/01/P_20241120_151900-s-150x150.jpg",
+          "/uploads/2025/01/P_20241120_151748-s-150x150.jpg",
+          "/uploads/2025/01/P_20241120_153927-s-150x150.jpg",
+          "/uploads/2025/01/P_20241120_153828-s-150x150.jpg",
+          "/uploads/2025/01/P_20241120_153815-s-150x150.jpg",
+          "/uploads/2025/01/P_20241120_160611-s-150x150.jpg",
+          "/uploads/2024/12/P_20241120_153959-s-150x150.jpg",
+          "/uploads/2025/01/P_20241115_091427-s-150x150.jpg",
+          "/uploads/2025/01/P_20241115_090847-s-150x150.jpg",
+          "/uploads/2025/01/P_20241115_090914-s-150x150.jpg",
+          "/uploads/2025/01/P_20241115_093822-s-150x150.jpg",
+          "/uploads/2025/01/P_20241115_154227-s-150x150.jpg",
+          "/uploads/2025/01/P_20241113_143429-s-150x150.jpg"
         ]
       },
       {
@@ -1123,15 +1123,15 @@
         "heading": "",
         "columns": 3,
         "images": [
-          "https://maryjoyethiopia.org/wp-content/uploads/elementor/thumbs/logo_usaid-qtwg45cj2ncb3rg08rlagtgjpq70kguo1b5wqkk2vq.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/elementor/thumbs/logo_fhi360_w-qtwfx5fs71rgo9lx3qp9wl10igon9l2lqobs4exl7a.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/elementor/thumbs/logo_WorldBank_w-qtwfxa4z57xwabf3caqer1ubhe1hc2l9fbl7isqmc6.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/elementor/thumbs/logo_BMSF_w-qtwfx5fs71rgo9lx3qp9wl10igon9l2lqobs4exl7a.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/elementor/thumbs/logo_ethiotelecom-qtwg1hgzpjp27jb9sm5cehnj4fbkrca1o4mdsci8ie.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/elementor/thumbs/logo_mathiwos-qtwg32t5afvjvqzzhsxl4l6ncxgysvlo80f02857yu.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/elementor/thumbs/logo_ministry-qtwg15938p8c0lt0ryv702qjeezsz9xjag52jr0cra.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/elementor/thumbs/logo_ethiopia-qtwfw4s2sida3h361sutpca1cfpbxe12lmvuemfxxy.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/elementor/thumbs/logo_merci-hands-europe-qyxj1bw0vw6r33xmyzxv7u82ucirxwvj1ba280fhqu.png"
+          "/uploads/elementor/thumbs/logo_usaid-qtwg45cj2ncb3rg08rlagtgjpq70kguo1b5wqkk2vq.png",
+          "/uploads/elementor/thumbs/logo_fhi360_w-qtwfx5fs71rgo9lx3qp9wl10igon9l2lqobs4exl7a.png",
+          "/uploads/elementor/thumbs/logo_WorldBank_w-qtwfxa4z57xwabf3caqer1ubhe1hc2l9fbl7isqmc6.png",
+          "/uploads/elementor/thumbs/logo_BMSF_w-qtwfx5fs71rgo9lx3qp9wl10igon9l2lqobs4exl7a.png",
+          "/uploads/elementor/thumbs/logo_ethiotelecom-qtwg1hgzpjp27jb9sm5cehnj4fbkrca1o4mdsci8ie.png",
+          "/uploads/elementor/thumbs/logo_mathiwos-qtwg32t5afvjvqzzhsxl4l6ncxgysvlo80f02857yu.png",
+          "/uploads/elementor/thumbs/logo_ministry-qtwg15938p8c0lt0ryv702qjeezsz9xjag52jr0cra.png",
+          "/uploads/elementor/thumbs/logo_ethiopia-qtwfw4s2sida3h361sutpca1cfpbxe12lmvuemfxxy.png",
+          "/uploads/elementor/thumbs/logo_merci-hands-europe-qyxj1bw0vw6r33xmyzxv7u82ucirxwvj1ba280fhqu.png"
         ]
       },
       {
@@ -1414,17 +1414,17 @@
         "heading": "",
         "columns": 6,
         "images": [
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/05/logo_usaid.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/05/logo_usaid.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/logo_fhi360_w.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/logo_WorldBank_w.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/05/logo_ministry.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/12/logo_merci-hands-europe.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/logo_BMSF_w.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/05/logo_mathiwos.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/05/logo_ethiotelecom.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/05/logo_ethiopia.png",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/05/logo_ethiopia.png"
+          "/uploads/2024/05/logo_usaid.png",
+          "/uploads/2024/05/logo_usaid.png",
+          "/uploads/2024/06/logo_fhi360_w.png",
+          "/uploads/2024/06/logo_WorldBank_w.png",
+          "/uploads/2024/05/logo_ministry.png",
+          "/uploads/2024/12/logo_merci-hands-europe.png",
+          "/uploads/2024/06/logo_BMSF_w.png",
+          "/uploads/2024/05/logo_mathiwos.png",
+          "/uploads/2024/05/logo_ethiotelecom.png",
+          "/uploads/2024/05/logo_ethiopia.png",
+          "/uploads/2024/05/logo_ethiopia.png"
         ]
       },
       {
@@ -1507,9 +1507,9 @@
         "heading": "",
         "columns": 3,
         "images": [
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/MJ-USA-Campaign-Broachure-Design-final-1-1024x749.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/MJ-USA-Campaign-Broachure-Design-final-2-1024x725.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/Gedam-Sefer-Promotional-Material.jpg"
+          "/uploads/2024/06/MJ-USA-Campaign-Broachure-Design-final-1-1024x749.jpg",
+          "/uploads/2024/06/MJ-USA-Campaign-Broachure-Design-final-2-1024x725.jpg",
+          "/uploads/2024/06/Gedam-Sefer-Promotional-Material.jpg"
         ]
       },
       {
@@ -1549,8 +1549,8 @@
         "heading": "",
         "columns": 2,
         "images": [
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/photo_2024-06-27_16-40-17.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/photo_2024-06-27_16-40-10-2.jpg"
+          "/uploads/2025/01/photo_2024-06-27_16-40-17.jpg",
+          "/uploads/2025/01/photo_2024-06-27_16-40-10-2.jpg"
         ]
       },
       {
@@ -1716,9 +1716,9 @@
         "heading": "",
         "columns": 3,
         "images": [
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/Donation-1.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/06/Donation-2.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/05/running-6.jpeg"
+          "/uploads/2024/06/Donation-1.jpg",
+          "/uploads/2024/06/Donation-2.jpg",
+          "/uploads/2024/05/running-6.jpeg"
         ]
       },
       {
@@ -1783,7 +1783,7 @@
         "heading": "",
         "columns": 1,
         "images": [
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/04/011dc49665658870d8a658c8260f925e-240x300.png"
+          "/uploads/2025/04/011dc49665658870d8a658c8260f925e-240x300.png"
         ]
       }
     ]
@@ -1843,9 +1843,9 @@
         "heading": "",
         "columns": 3,
         "images": [
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/11/3-1-1024x1024.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/11/1-1-1024x1024.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/11/2-1-1024x1024.jpg"
+          "/uploads/2025/11/3-1-1024x1024.jpg",
+          "/uploads/2025/11/1-1-1024x1024.jpg",
+          "/uploads/2025/11/2-1-1024x1024.jpg"
         ]
       },
       {
@@ -1913,9 +1913,9 @@
         "heading": "",
         "columns": 3,
         "images": [
-          "https://maryjoyethiopia.org/wp-content/uploads/2025/01/about-cover-1.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/08/photo_2024-06-02_00-13-51.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/07/Ethiopian-Mother-photo.jpg"
+          "/uploads/2025/01/about-cover-1.jpg",
+          "/uploads/2024/08/photo_2024-06-02_00-13-51.jpg",
+          "/uploads/2024/07/Ethiopian-Mother-photo.jpg"
         ]
       },
       {
@@ -2178,9 +2178,9 @@
         "heading": "",
         "columns": 3,
         "images": [
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/08/Arbaminch-Run-3-1024x682.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/08/Arbaminch-Run-4-1024x682.jpg",
-          "https://maryjoyethiopia.org/wp-content/uploads/2024/08/Arbaminch-Run-5-1024x682.jpg"
+          "/uploads/2024/08/Arbaminch-Run-3-1024x682.jpg",
+          "/uploads/2024/08/Arbaminch-Run-4-1024x682.jpg",
+          "/uploads/2024/08/Arbaminch-Run-5-1024x682.jpg"
         ]
       },
       {

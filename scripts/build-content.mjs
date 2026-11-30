@@ -6,13 +6,30 @@ const manifest = JSON.parse(fs.readFileSync(path.resolve("scrape/manifest.json")
 const OUT = path.resolve("src/data");
 
 const missing = new Set();
+const linked = new Set();
+
+const isAssetUrl = (v) =>
+  /^https:\/\//.test(v) && /\.(jpe?g|png|gif|webp|svg|ico|pdf)(\?|$)/i.test(v);
 
 function localize(node) {
-  if (Array.isArray(node)) return node.forEach(localize);
+  if (Array.isArray(node)) {
+    // Bare asset URLs inside arrays (hero `slideshow`, gallery `images`) need the
+    // same rewrite as object properties.
+    node.forEach((v, i) => {
+      if (typeof v !== "string") localize(v);
+      else if (isAssetUrl(v)) {
+        if (manifest[v]) node[i] = manifest[v];
+        // Never downloaded (the old site blocks scripted downloads), so keep
+        // linking to it there.
+        else linked.add(v);
+      }
+    });
+    return;
+  }
   if (node && typeof node === "object") {
     for (const [k, v] of Object.entries(node)) {
       if (typeof v === "string") {
-        if (/^https:\/\//.test(v) && /\.(jpe?g|png|gif|webp|svg|ico|pdf)(\?|$)/i.test(v)) {
+        if (isAssetUrl(v)) {
           if (manifest[v]) node[k] = manifest[v];
           else {
             // Asset missing upstream (404 on the live server) — render without it
@@ -70,8 +87,11 @@ for (const slug of order) {
 fs.writeFileSync(path.join(OUT, "content.json"), JSON.stringify(pages, null, 2), "utf8");
 console.log("wrote", pages.length, "pages");
 if (missing.size) {
-  console.log("\nASSETS NOT DOWNLOADED (" + missing.size + "):");
+  console.log("\nASSETS NOT DOWNLOADED, LEFT OUT (" + missing.size + "):");
   for (const m of missing) console.log("  " + m);
-} else {
-  console.log("all images localized");
 }
+if (linked.size) {
+  console.log("\nASSETS NOT DOWNLOADED, LINKED TO THE ORIGINAL SITE (" + linked.size + "):");
+  for (const m of linked) console.log("  " + m);
+}
+if (!missing.size && !linked.size) console.log("all images localized");
